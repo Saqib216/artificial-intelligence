@@ -69,4 +69,4 @@ g.add_edge("K", "M")
 g.add_edge("I", "L")
 
 print("BFS with goal:")
-g.bfs_with_goal("A", "Z")
+g.bfs_with_goal("A", "G")

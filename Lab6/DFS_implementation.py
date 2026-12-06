@@ -11,7 +11,8 @@ class Graph:
             self.graph[v] = []
 
         self.graph[u].append(v)
-
+        # self.graph[v].append(u)
+        
     def dfs(self, start):
         stack = []
         visited = []
